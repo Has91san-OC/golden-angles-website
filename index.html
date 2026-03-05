@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>الزوايا الذهبية — Golden Angles</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <div class="logo-text">
+          <strong>Golden Angles</strong>
+          <small>الزوايا الذهبية</small>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#portfolio">أعمالنا</a>
+        <a href="#blog">المدونة</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary">ابدأ مشروعك</a>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="hero-badge">🌟 وكالة إبداعية رقمية</span>
+      <h1>نصنع تجارب<br/><span class="gradient-text">رقمية استثنائية</span></h1>
+      <p>تصوير احترافي · إنتاج فيديو · هوية بصرية · ذكاء اصطناعي<br/>نحوّل أفكارك إلى واقع مبهر</p>
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary btn-lg">اكتشف أعمالنا</a>
+        <a href="#services" class="btn btn-outline btn-lg">خدماتنا</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>150+</strong><span>مشروع منجز</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>80+</strong><span>عميل سعيد</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>5+</strong><span>سنوات خبرة</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>اسحب للأسفل</span>
+    <div class="scroll-arrow">↓</div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">ما نقدمه</span>
+      <h2>خدماتنا الإبداعية</h2>
+      <p>نجمع بين الإبداع والتقنية لنقدم لك أفضل النتائج</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">📸</div>
+        <h3>التصوير الاحترافي</h3>
+        <p>تصوير منتجات، مناسبات، وبورتريه بأعلى مستوى احترافي مع معالجة احترافية</p>
+        <a href="#" class="service-link">اعرف أكثر ←</a>
+      </div>
+      <div class="service-card featured">
+        <div class="service-badge">الأكثر طلباً</div>
+        <div class="service-icon">🎬</div>
+        <h3>إنتاج الفيديو</h3>
+        <p>فيديوهات احترافية للسوشل ميديا، الإعلانات، والعروض التقديمية بأسلوب سينمائي</p>
+        <a href="#" class="service-link">اعرف أكثر ←</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🤖</div>
+        <h3>الذكاء الاصطناعي</h3>
+        <p>إنتاج محتوى بالـ AI، صور، فيديو، وأصوات باستخدام أحدث تقنيات الذكاء الاصطناعي</p>
+        <a href="#" class="service-link">اعرف أكثر ←</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>الهوية البصرية</h3>
+        <p>تصميم شعار، ألوان، خطوط، وكل عناصر هويتك البصرية بأسلوب احترافي فريد</p>
+        <a href="#" class="service-link">اعرف أكثر ←</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>إدارة السوشل ميديا</h3>
+        <p>محتوى يومي، جدولة، تحليل أداء، وإدارة كاملة لحساباتك على منصات التواصل</p>
+        <a href="#" class="service-link">اعرف أكثر ←</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🥽</div>
+        <h3>Extended Reality XR</h3>
+        <p>تجارب AR وVR متقدمة، مجسمات ثلاثية الأبعاد، وتقنيات الواقع المعزز</p>
+        <a href="#" class="service-link">اعرف أكثر ←</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">إبداعنا</span>
+      <h2>آخر أعمالنا</h2>
+      <p>نماذج من مشاريعنا المميزة</p>
+    </div>
+    <div class="portfolio-filter">
+      <button class="filter-btn active">الكل</button>
+      <button class="filter-btn">تصوير</button>
+      <button class="filter-btn">فيديو</button>
+      <button class="filter-btn">هوية</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-item large">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)">
+          <div class="portfolio-overlay">
+            <h4>مجسم Golden Nexus</h4>
+            <span>3D · XR</span>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#2d1b69,#11998e,#38ef7d)">
+          <div class="portfolio-overlay">
+            <h4>هوية بصرية كاملة</h4>
+            <span>هوية بصرية</span>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#f7971e,#ffd200,#f7971e)">
+          <div class="portfolio-overlay">
+            <h4>إعلان سوشل ميديا</h4>
+            <span>فيديو</span>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#8e2de2,#4a00e0)">
+          <div class="portfolio-overlay">
+            <h4>تجربة AR تفاعلية</h4>
+            <span>XR · 3D</span>
+          </div>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <div class="portfolio-img" style="background:linear-gradient(135deg,#f953c6,#b91d73)">
+          <div class="portfolio-overlay">
+            <h4>تصوير منتجات</h4>
+            <span>تصوير</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog" id="blog">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">معرفة وإلهام</span>
+      <h2>من المدونة</h2>
+      <p>مقالات وأفكار تقنية وإبداعية</p>
+    </div>
+    <div class="blog-grid">
+      <article class="blog-card featured-post">
+        <div class="blog-img" style="background:linear-gradient(135deg,#0f0c29,#302b63,#24243e)">
+          <span class="blog-cat">ذكاء اصطناعي</span>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta"><span>🗓 مارس 2026</span><span>· 5 دقائق قراءة</span></div>
+          <h3>كيف يغيّر الذكاء الاصطناعي صناعة الإعلام في عُمان</h3>
+          <p>اكتشف كيف تستخدم الشركات العُمانية أحدث أدوات AI لإنتاج محتوى احترافي بتكلفة أقل وجودة أعلى...</p>
+          <a href="#" class="blog-link">اقرأ المزيد ←</a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-img sm" style="background:linear-gradient(135deg,#f7971e,#ffd200)">
+          <span class="blog-cat">تصوير</span>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta"><span>🗓 فبراير 2026</span></div>
+          <h3>أسرار التصوير الاحترافي للمنتجات</h3>
+          <a href="#" class="blog-link">اقرأ المزيد ←</a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-img sm" style="background:linear-gradient(135deg,#11998e,#38ef7d)">
+          <span class="blog-cat">سوشل ميديا</span>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta"><span>🗓 يناير 2026</span></div>
+          <h3>استراتيجية محتوى ناجحة في 2026</h3>
+          <a href="#" class="blog-link">اقرأ المزيد ←</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">آراء العملاء</span>
+      <h2>ماذا يقولون عنّا</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"عمل احترافي جداً، تجاوز توقعاتي. الفريق ملتزم ومبدع والنتائج مذهلة."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">أ</div>
+          <div><strong>أحمد المعمري</strong><small>مدير تسويق</small></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"أفضل وكالة تعاملت معها. سرعة في التنفيذ وجودة لا تُقارن. سأتعامل معهم دائماً."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">س</div>
+          <div><strong>سالم الحارثي</strong><small>رجل أعمال</small></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"استخدام الذكاء الاصطناعي في إنتاج المحتوى كان مذهلاً. وفّر لنا وقتاً ومالاً كبيراً."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">ن</div>
+          <div><strong>نورة الزدجالية</strong><small>مؤثرة رقمية</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <div class="cta-content">
+      <h2>جاهز تبدأ مشروعك؟</h2>
+      <p>تواصل معنا الآن وسنحوّل فكرتك إلى واقع مبهر</p>
+      <a href="#contact" class="btn btn-white btn-lg">ابدأ الآن ✦</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">تواصل معنا</span>
+      <h2>نحن هنا لك</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item"><span>📍</span><div><strong>الموقع</strong><p>سلطنة عُمان</p></div></div>
+        <div class="contact-item"><span>📞</span><div><strong>الهاتف</strong><p>+968 95856101</p></div></div>
+        <div class="contact-item"><span>🏢</span><div><strong>السجل التجاري</strong><p>1223893</p></div></div>
+        <div class="contact-item"><span>🌐</span><div><strong>المواقع</strong><p>Instagram · YouTube · X</p></div></div>
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="اسمك الكريم" required/>
+        <input type="tel" placeholder="رقم الهاتف"/>
+        <select>
+          <option>نوع الخدمة</option>
+          <option>تصوير احترافي</option>
+          <option>إنتاج فيديو</option>
+          <option>هوية بصرية</option>
+          <option>ذكاء اصطناعي</option>
+          <option>XR / 3D</option>
+        </select>
+        <textarea placeholder="تفاصيل مشروعك..." rows="4"></textarea>
+        <button type="submit" class="btn btn-primary btn-full">أرسل طلبك ✦</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon">✦</span>
+          <div class="logo-text">
+            <strong>Golden Angles</strong>
+            <small>الزوايا الذهبية</small>
+          </div>
+        </div>
+        <p>وكالة إبداعية رقمية متخصصة في التصوير، الإنتاج الإعلامي، والذكاء الاصطناعي في سلطنة عُمان.</p>
+      </div>
+      <div class="footer-links">
+        <h4>الخدمات</h4>
+        <ul>
+          <li><a href="#">تصوير احترافي</a></li>
+          <li><a href="#">إنتاج فيديو</a></li>
+          <li><a href="#">هوية بصرية</a></li>
+          <li><a href="#">ذكاء اصطناعي</a></li>
+          <li><a href="#">XR / 3D</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#">من نحن</a></li>
+          <li><a href="#">أعمالنا</a></li>
+          <li><a href="#">المدونة</a></li>
+          <li><a href="#">تواصل</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>النشرة الإخبارية</h4>
+        <p>اشترك لتصلك أحدث أخبار التقنية والإبداع</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="بريدك الإلكتروني"/>
+          <button class="btn btn-primary">اشترك</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Golden Angles · الزوايا الذهبية · جميع الحقوق محفوظة</p>
+      <div class="social-links">
+        <a href="#">📸</a><a href="#">🎬</a><a href="#">🐦</a><a href="#">💼</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
